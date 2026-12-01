@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 345">
+  <defs>
+    <linearGradient id="leather" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#b87543"/>
+      <stop offset="1" stop-color="#68442f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="230" cy="270" rx="126" ry="14" fill="#30241b" opacity=".14"/>
+  <path d="M165 72c8-13 25-16 39-8l50 27 19 46c9 20 24 35 48 45l42 18c20 9 31 22 30 37-1 16-14 25-35 25H133c-30 0-45-14-38-34l28-73c10-25 22-55 42-83Z" fill="url(#leather)" stroke="#513523" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m169 88 64 19 31 46-77 11-57-29z" fill="#d39a67" stroke="#513523" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m185 101 48 14m-59 2 50 14m-60 2 50 14" stroke="#f0d1a8" stroke-width="5" stroke-linecap="round"/>
+  <path d="m137 136 29 10-19 39-38-5z" fill="#897054" stroke="#513523" stroke-width="4"/>
+  <path d="M98 224c52 7 113 7 171-3 50-8 81-3 118 12 16 7 22 19 15 28-5 7-17 10-34 10H125c-35 0-53-10-49-26 2-10 10-17 22-21Z" fill="#d5c3a7" stroke="#513523" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M91 245c76 10 151 7 218-4m-191 23 14 2m18 0 14 2m18 0 14 2m18 0 14 2m18 0 14 2" stroke="#80694f" stroke-width="5" stroke-linecap="round"/>
+  <path d="m289 186 39 15" stroke="#e0b07b" stroke-width="6" stroke-linecap="round"/>
+</svg>

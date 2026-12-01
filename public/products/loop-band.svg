@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 345">
+  <defs>
+    <linearGradient id="fabric" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#d8c68a"/>
+      <stop offset="1" stop-color="#a9975b"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="230" cy="273" rx="95" ry="13" fill="#473e29" opacity=".13"/>
+  <path d="M167 83c28-19 98-19 126 0l-30 43c-17-10-49-10-66 0z" fill="url(#fabric)" stroke="#574d31" stroke-width="5"/>
+  <path d="M197 218c17 10 49 10 66 0l30 43c-28 19-98 19-126 0z" fill="url(#fabric)" stroke="#574d31" stroke-width="5"/>
+  <rect x="166" y="112" width="128" height="121" rx="42" fill="#e2d4a9" stroke="#574d31" stroke-width="5"/>
+  <rect x="184" y="130" width="92" height="85" rx="28" fill="#f7f2df" stroke="#95865a" stroke-width="4"/>
+  <path d="M189 146h82m-86 14h90m-90 14h90m-90 14h90m-86 14h82" stroke="#c1b27e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M182 86c29 13 67 13 96 0m-96 174c29-13 67-13 96 0" fill="none" stroke="#f0e5c4" stroke-width="4" stroke-linecap="round"/>
+</svg>

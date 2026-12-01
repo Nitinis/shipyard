@@ -1,9 +1,33 @@
+import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import ReviewsSection from "./ReviewsSection";
 import { getProduct, products } from "../../data/products";
 
 export function generateStaticParams() {
   return products.map((product) => ({ id: product.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product not found",
+      description: "This product is not available in the ShipYard catalog.",
+    };
+  }
+
+  return {
+    title: product.name,
+    description: product.tagline,
+  };
 }
 
 export default async function ProductPage({
@@ -27,9 +51,14 @@ export default async function ProductPage({
       <article className="detail">
         <div className="detail-art" style={{ backgroundColor: product.accent }}>
           <span className="detail-art-label">{product.category}</span>
-          <span className="detail-emoji" aria-hidden="true">
-            {product.emoji}
-          </span>
+          <Image
+            src={product.image}
+            alt={product.name}
+            fill
+            sizes="(max-width: 700px) 100vw, 50vw"
+            className="detail-img"
+            priority
+          />
           <span className="detail-art-id">SHIPYARD / {product.id}</span>
         </div>
         <div className="detail-body">
@@ -53,6 +82,7 @@ export default async function ProductPage({
           </Link>
         </div>
       </article>
+      <ReviewsSection productName={product.name} />
     </main>
   );
 }

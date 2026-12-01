@@ -4,7 +4,7 @@ export interface Product {
   tagline: string;
   price: number;
   category: "Sneakers" | "Audio" | "Wearables" | "Gadgets";
-  emoji: string;
+  image: string;
   accent: string;
   description: string;
   specs: string[];
@@ -17,7 +17,7 @@ export const products: Product[] = [
     tagline: "Easy miles start here.",
     price: 129,
     category: "Sneakers",
-    emoji: "👟",
+    image: "/products/wave-runner.svg",
     accent: "#d8e6d5",
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
@@ -29,7 +29,7 @@ export const products: Product[] = [
     tagline: "Find your own way out.",
     price: 148,
     category: "Sneakers",
-    emoji: "🥾",
+    image: "/products/trail-form.svg",
     accent: "#e9c69e",
     description:
       "A steady, grippy trail shoe made for changing ground, steep climbs, and long days outside.",
@@ -41,7 +41,7 @@ export const products: Product[] = [
     tagline: "Your soundtrack, uninterrupted.",
     price: 89,
     category: "Audio",
-    emoji: "🎧",
+    image: "/products/pulse-buds.svg",
     accent: "#ddd3ee",
     description:
       "Compact wireless earbuds with rich, balanced sound, active noise cancellation, and an all-day case.",
@@ -53,7 +53,7 @@ export const products: Product[] = [
     tagline: "Bring a little atmosphere.",
     price: 119,
     category: "Audio",
-    emoji: "🔊",
+    image: "/products/field-speaker.svg",
     accent: "#f0d7c8",
     description:
       "A pocket-sized Bluetooth speaker with a warm, clear sound that travels from the desk to the campsite.",
@@ -65,7 +65,7 @@ export const products: Product[] = [
     tagline: "A little more in your stride.",
     price: 199,
     category: "Wearables",
-    emoji: "⌚",
+    image: "/products/stride-watch.svg",
     accent: "#cbdce7",
     description:
       "A focused fitness watch that tracks your routes, recovery, and daily movement without getting in the way.",
@@ -77,7 +77,7 @@ export const products: Product[] = [
     tagline: "Ready when you are.",
     price: 39,
     category: "Wearables",
-    emoji: "📿",
+    image: "/products/loop-band.svg",
     accent: "#e7d8ad",
     description:
       "A soft, lightweight everyday band designed to move comfortably from a workout to the rest of your day.",
@@ -89,7 +89,7 @@ export const products: Product[] = [
     tagline: "A softer kind of focus.",
     price: 74,
     category: "Gadgets",
-    emoji: "💡",
+    image: "/products/orbit-lamp.svg",
     accent: "#f0e2a8",
     description:
       "A compact, dimmable desk light with a warm glow for late-night ideas and early starts.",
@@ -101,7 +101,7 @@ export const products: Product[] = [
     tagline: "Keep good things going.",
     price: 54,
     category: "Gadgets",
-    emoji: "🔋",
+    image: "/products/pocket-power.svg",
     accent: "#c9dfd7",
     description:
       "A slim high-capacity power bank that gives your everyday devices a dependable charge wherever you go.",
